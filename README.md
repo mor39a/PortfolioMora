@@ -1,8 +1,7 @@
 # Santiago Mora's Portfolio
 
 > [!NOTE]
-> * The next image is just a wireframe and isn't the final product.
-> * The profile photo is temporary, it isn't the final photo.
+> The profile photo is temporary, it isn't the final photo.
 
 <div align="center">
   <img src=".\Resources\Preview.png" alt="Portfolio Preview"/>
